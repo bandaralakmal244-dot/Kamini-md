@@ -1,0 +1,17 @@
+
+{
+  "120363412297792550@g.us": {
+    "antiSpam": false,
+    "antiBadword": true,
+    "warnings": {
+      "156874469027989@lid": 1
+    }
+  },
+  "120363411510701580@g.us": {
+    "antiSpam": false,
+    "antiBadword": false,
+    "warnings": {
+      "34300128972977@lid": 1
+    }
+  }
+}
