@@ -1,0 +1,16 @@
+
+{
+  "alwaysOnline": false,
+  "autoTyping": true,
+  "autoSeen": false,
+  "autoReact": false,
+  "statusSeen": true,
+  "statusReact": true,
+  "aiStatus": false,
+  "aiInbox": true,
+  "aiGroups": false,
+  "antiLink": true,
+  "antiSpam": false,
+  "welcome": false,
+  "botMode": "public"
+}
